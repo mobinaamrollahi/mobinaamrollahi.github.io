@@ -1,4 +1,5 @@
 ## News
+- **[Nov. 2026]** My MS thesis "Towards Seamless Social Navigation: Insights into Human Action Representation and Modeling in Human-Robot Interaction" received the **Research Excellence Award, Graduate College, Iowa State University (M.Sc. Thesis)**!
 - **[Oct. 2026]** Defended and passed my Master of Science in Industrial Engineering!
 - **[Oct. 2026]** I will be at HFES 2026 in Reno, NV, presenting the work "Adaptive Social Navigation: Accounting for Human Behavioral Heterogeneity via Dynamic Shifts Across Behavioral Archetypes."
 - **[June 2026]** I will be at the [Midwest Robotics Workshop](https://www.ttic.edu/mwrw/), presenting our work on "Safe Social Robot Navigation with Behaviorally Adaptive Human Models in Efficient Spaces."
