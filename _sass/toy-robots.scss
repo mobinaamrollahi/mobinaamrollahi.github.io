@@ -1,0 +1,43 @@
+// Toy robots gallery (/toy-robots/) and robot pages
+
+.robot-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 24px;
+  margin: 0 0 20px;
+}
+
+.robot-card {
+  display: block;
+  text-align: center;
+}
+
+.robot-card img,
+.robot-hero {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 3px 3px 6px #888;
+  background-color: #e5e5e5; // visible frame until the photo is added
+}
+
+.robot-card img {
+  aspect-ratio: 1 / 1;
+  transition: transform 0.2s ease-in-out;
+}
+
+.robot-card:hover img {
+  transform: scale(1.03);
+}
+
+.robot-card .robot-name {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.robot-hero {
+  max-width: 400px;
+  margin: 0 0 20px;
+}
